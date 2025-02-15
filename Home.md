@@ -3,9 +3,9 @@ Welcome to the Pasture Pals wiki! Here, you'll find everything you need to know 
 
 ## Table of Contents
 ### Bestiary
-  - [**Cows**](https://github.com/user-attachments/assets/1e29055b-d404-486f-a93f-601350b9931b)
-  - **Pigs**
-  - **Pets**
+  - [**Cows**](#cows)
+  - [**Pigs**](#pigs)
+  - [**Pets**](#pets)
 
 
 ## Bestiary
@@ -85,3 +85,54 @@ Sooty Pigs spawn in Windswept Hills, Windswept Gravelly Hills, and Stony Peaks.
 <img align="left" width="4%" src="https://github.com/user-attachments/assets/66d30d83-d926-4cda-b6ea-f659e625d090"></img>
 #### Spotted Pig
 Spotted Pigs spawn in Jungle, Bamboo Jungle, Sparse Jungle, and Savanna Plateau.
+
+### Pets
+#### Wolf
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/48e88f23-5806-4823-9d4d-c5022e144a1e"></img>
+#### Skeleton Wolf
+Skeleton Wolves spawn in all Forest biomes during a full moon.
+
+#### Cats
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/9f3b4e6a-ee7e-4dca-a5d7-a85e5250fcca"></img>
+#### Ashen Cat
+Ashen Cats are a cat variant of the Ashen Wolf. They spawn in Taiga Villages.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/328c1196-9ca4-4c2c-9202-093643970fa9"></img>
+#### Blacker Cat
+Blacker Cats are a cat variant of the Black Wolf. They spawn in Taiga Villages.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/84056a58-410d-4a40-8c89-8f9813a3df49"></img>
+#### Chestnut Cat
+Chestnut Cats are a cat variant of the Chestnut Wolf. They spawn in Plains Villages.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/35052eba-8ead-41f4-acf9-e33b5cfa9851"></img>
+#### Clam Cat
+Clam Cats are an unused cat variant from Minecraft Dungeons. They spawn in Swamp Huts.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/42ac9c2b-9bd6-4d66-a8c0-4a5d5744a872"></img>
+#### Gray Tabby
+Gray Tabbies are an unused cat variant from Minecraft Bedrock. They spawn in Swamp Huts.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/b375affa-257f-4f5f-a4ea-e9aa54bcd065"></img>
+#### Grey Tabby
+Grey Cats are a cat variant from Minecraft Dungeons. They spawn in Plains Villages.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/5c6e793e-5d99-4118-b4ab-ef30aa9f5908"></img>
+#### Rusty Cats
+Rusty Cats are a cat variant of the Rusty Wolf. They spawn in Savanna Villages.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/0e3eecc8-cecf-4aeb-b74e-355629bcce2b"></img>
+#### Snowy Cats
+Snowy Cats are a cat variant of the Snowy Wolf. They spawn in Snowy Villages.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/602f872c-748d-43f4-b752-2db20bac4bcf"></img>
+#### Spotted Cats
+Spotted Cats are a cat variant of the Spotted Wolf. They spawn in Desert Villages.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/4c2e03f5-5aec-4b85-b132-00c87eca7694"></img>
+#### Striped Cats
+Striped Cats are a cat variant of the Striped Wolf. They spawn in Plains and Desert Villages.
+
+<img align="left" width="4%" src="https://github.com/user-attachments/assets/bf099a33-daf7-41f6-8b02-a438ad8dd01a"></img>
+#### Woods Cats
+Woods Cats are a cat variant of the Woods Wolf. They spawn in Plains Villages.
