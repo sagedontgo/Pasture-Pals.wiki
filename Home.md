@@ -2,10 +2,7 @@
 Welcome to the Pasture Pals wiki! Here, you'll find everything you need to know about the data pack!
 
 ## Table of Contents
-### Bestiary
-  - [**Cows**](#cows)
-  - [**Pigs**](#pigs)
-  - [**Pets**](#pets)
+### [Bestiary](https://github.com/sagedontgo/Pasture-Pals/wiki/Bestiary)
 
 
 ## Bestiary
