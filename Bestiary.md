@@ -1,6 +1,7 @@
 ## Directory
   - [**Cows**](#cows)
   - [**Pigs**](#pigs)
+  - [**Chickens**](#chickens)
   - [**Pets**](#pets)
 
 ***
@@ -79,6 +80,39 @@ Sooty Pigs spawn in Windswept Hills, Windswept Gravelly Hills, and Stony Peaks.
 <img align="left" width="4%" src="https://github.com/user-attachments/assets/66d30d83-d926-4cda-b6ea-f659e625d090"></img>
 #### Spotted Pig
 Spotted Pigs spawn in Jungle, Bamboo Jungle, Sparse Jungle, and Savanna Plateau.
+
+### Chickens
+<img align="left" width="4%" src="https://minecraft.wiki/images/Amber_Chicken.png?3c8f7"></img>
+#### Amber Chicken
+Amber Chickens yield Amber Eggs & Feathers, and spawn only in Birch and Old Growth Birch forests.
+
+<img align="left" width="4%" src="https://minecraft.wiki/images/Bronzed_Chicken.png?551c2"></img>
+#### Bronzed Chicken
+Bronzed Chickens yield Bronzed Eggs & Feathers, and spawn in the Jungles and Savannas.
+
+<img align="left" width="4%" src="https://minecraft.wiki/images/thumb/Cluckshroom.png/800px-Cluckshroom.png?68791"></img>
+#### Cluckshroom
+Cluckshrooms yield Cluckshroom Eggs & Feathers, and spawn in the Dark Forest and Mangrove Swamps.
+
+<img align="left" width="4%" src="https://minecraft.wiki/images/Fancy_Chicken.png?8e419"></img>
+#### Fancy Chicken
+Fancy Chickens yield Fancy Eggs & Feathers, and spawn in the Badlands, Sparse Jungle, Meadow, and Grove.
+
+<img align="left" width="4%" src="https://minecraft.wiki/images/Gold_Crested_Chicken.png?2dcfb"></img>
+#### Gold-Crested Chicken
+Gold-Crested Chickens yield Gold-Crested Eggs & Feathers, and spawn in the Sunflower Plains, Cherry Grove, and Flower Forest.
+
+<img align="left" width="4%" src="https://minecraft.wiki/images/Midnight_Chicken.png?b24a6"></img>
+#### Midnight Chicken
+Midnight Chickens yield Midnight Eggs & Feathers, and spawn in the Taiga biomes.
+
+<img align="left" width="4%" src="https://minecraft.wiki/images/Skewbald_Chicken.png?579fc"></img>
+#### Skewbald Chicken
+Skewbald Chickens yield Skewbald Eggs & Feathers, and spawn in the Meadow, Cherry Grove, and Savanna Plateau.
+
+<img align="left" width="4%" src="https://minecraft.wiki/images/Stormy_Chicken.png?c78ac"></img>
+#### Stormy Chicken
+Stormy Chickens yield Stormy Chickens Eggs & Feathers, and spawn in the Windswept biomes.
 
 ## Pets
 ### Wolf
