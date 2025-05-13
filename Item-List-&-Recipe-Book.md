@@ -9,8 +9,11 @@ Welcome to the Item List. Here, you'll find descriptions of items and how to obt
    - [**Usable Items**](#usable-items)
 
 ## Farmers' Workbench 
+
+
 <img align="left" width="4%" src="https://github.com/user-attachments/assets/58f152c5-1203-46a2-98a4-0788fab41e66"></img>
-The farmers' workbench is the most important block you will need in Pasture Pals. It is where you will craft the recipes found in the recipe book. Find this blocks' crafting recipe here.
+The farmers' workbench is the most important block you will need in Pasture Pals. It is where you will craft the recipes below. Find this blocks' crafting recipe [here](https://github.com/user-attachments/assets/efb64140-89be-4f8a-ba86-92625688808e). * *Can be of any Wooden slab*
+
 
 ## Eggs
 #### Amber Egg <img align="left" width="4%" src="https://github.com/user-attachments/assets/c278cd9d-0f36-4caa-9b5f-4d38322fb5fc"></img> 
@@ -55,25 +58,30 @@ Warm Feathers are dropped by Warm Chickens, and can be used to craft Warm arrows
 
 ## Arrows
 #### Amber Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/a9b16e64-99f8-4659-827a-ea797df664b6"></img> 
-Amber Arrows inflict **Glowing** on a hit target for 5s.
+Amber Arrows inflict **Glowing** on a hit target for 5s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/0257202d-9e04-4a89-9b25-1ee4838da176)
 #### Bronzed Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/431aa295-a0ea-46fe-891d-a457e02f810c"></img> 
-Bronzed Arrows inflict **Slowness** on a hit target for 5s.
+Bronzed Arrows inflict **Slowness** on a hit target for 5s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/70f682ce-6d09-4428-9b7a-4494a88cdbed)
 #### Cluckshroom Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/109fabe1-008c-4b4a-b312-a28f860325bd"></img> 
-Cluckshroom Arrows inflict **Poison II** on a hit target for 3s.
+Cluckshroom Arrows inflict **Poison II** on a hit target for 3s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/f30533f7-69a0-4d48-a71d-fe31283abbb5)
 #### Cold Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/6259f830-75f5-45e6-8018-2d41074ef2a0"></img> 
-Cold Arrows inflict **Mining Fatigue III** on a hit target for 3s.
+Cold Arrows inflict **Mining Fatigue III** on a hit target for 3s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/3edb594f-31e8-4bd2-9e46-b6252612e238)
 #### Fancy Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/1d8d86d0-08e0-4537-800a-e4a82daa09e7"></img> 
-Fancy Arrows inflict **Weakness** on a hit target for 5s.
+Fancy Arrows inflict **Weakness** on a hit target for 5s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/0bebaded-6f9a-476e-9e99-ac42ebcd28f8)
 #### Gold-Crested Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/69a7fb33-3d13-4e2e-9ff6-0f8b7525165f"></img> 
-Gold-Crested Arrows inflict **Hunger** on a hit target for 5s.
+Gold-Crested Arrows inflict **Hunger** on a hit target for 5s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/571fb260-af43-42a7-9e78-a02dbb3a6e0c)
+
 #### Midnight Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/e78ba922-8dfa-487f-9ccc-6f7ffb2b53c6"></img> 
-Midnight Arrows inflict **Blindness** on a hit target for 3s.
+Midnight Arrows inflict **Blindness** on a hit target for 3s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/bc940a09-8daa-45ee-9438-74e9ec329d76)
+
 #### Skewbald Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/17e51db8-01de-4b01-a3db-0cf7e50d504a"></img> 
-Skewbald Arrows inflict **Nausea II** on a hit target for 10s.
+Skewbald Arrows inflict **Nausea II** on a hit target for 10s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/25289a8c-3bb4-400b-8dbb-c46faedebb0b)
+
 #### Stormy Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/d2c7d02f-42c7-49a0-9f9b-230ce12d9be4"></img> 
-Stormy Arrows inflict **Levitation** on a hit target for 1.5s.
+Stormy Arrows inflict **Levitation** on a hit target for 1.5s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/e5d40a5b-c363-42f0-a84f-70996a02dcf9)
+
 #### Warm Arrow <img align="left" width="4%" src="https://github.com/user-attachments/assets/27035d5e-5149-42b5-9dd1-628372c78b88"></img> 
-Warm Arrows inflict **Night Vision** on a hit target for 5s.
+Warm Arrows inflict **Night Vision** on a hit target for 5s. Craft in a Farmers' Workbench. [Recipe](https://github.com/user-attachments/assets/17722011-8c74-4ea6-9f93-06539f68962b)
+
 
 
 ## Milk Types
@@ -108,7 +116,7 @@ Charred Hide comes from Ashen Cows. It can be used in crafting a Smoldering Sadd
 
 ## Usable Items
 #### Snow Boots <img align="left" width="4%" src="https://github.com/user-attachments/assets/cf070d04-5294-4773-adf4-a45f5a3bc0d6"></img>
-Snow Boots can be crafted in a Farmers' Workbench. It grants Speed when on Snow, and Speed II when in powdered snow.
+Snow Boots can be crafted in a Farmers' Workbench. It grants Speed when on Snow, and Speed II when in powdered snow. [Recipe](https://github.com/user-attachments/assets/7fa12e4e-cef1-48a3-aaba-26f1f550bd1e)
 
 #### Smoldering Saddle <img align="left" width="4%" src="https://github.com/user-attachments/assets/71b6de2f-123d-4b25-983c-af9daecd3e43"></img>
-The Smoldering Saddle can be crafted in a Farmers' Workbench. It grants a Horse buffs, including speed and health.
+The Smoldering Saddle can be crafted in a Farmers' Workbench. It grants a Horse buffs, including speed and health. [Recipe](https://github.com/user-attachments/assets/c50cbd4f-9ccc-4ab4-8769-faf8b8bb45f9)
