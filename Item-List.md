@@ -2,6 +2,11 @@ Welcome to the Item List. Here, you'll find descriptions of items and how to obt
 ## Directory
    - [**Farmers' Workbench (IMPORTANT)**](#farmers-workbench)
    - [**Eggs**](#eggs)
+   - [**Feathers**](#feathers)
+   - [**Arrows**](#arrows)
+   - [**Milks**](#milk-types)
+   - [**Leathers**](#leather-types)
+   - [**Usable Items**](#usable-items)
 
 ## Farmers' Workbench 
 <img align="left" width="4%" src="https://github.com/user-attachments/assets/58f152c5-1203-46a2-98a4-0788fab41e66"></img>
