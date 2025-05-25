@@ -116,7 +116,7 @@ Charred Hide comes from Ashen Cows. It can be used in crafting a Smoldering Sadd
 
 ## Usable Items
 #### Snow Boots <img align="left" width="4%" src="https://github.com/user-attachments/assets/cf070d04-5294-4773-adf4-a45f5a3bc0d6"></img>
-Snow Boots can be crafted in a Farmers' Workbench. It grants Speed when on Snow, and Speed II when in powdered snow. [Recipe](https://github.com/user-attachments/assets/7fa12e4e-cef1-48a3-aaba-26f1f550bd1e)
+Snow Boots can be crafted in a Farmers' Workbench. It grants Speed when on Snow, and Speed II when in powdered snow. [Recipe](https://github.com/user-attachments/assets/c50cbd4f-9ccc-4ab4-8769-faf8b8bb45f9)
 
 #### Smoldering Saddle <img align="left" width="4%" src="https://github.com/user-attachments/assets/71b6de2f-123d-4b25-983c-af9daecd3e43"></img>
-The Smoldering Saddle can be crafted in a Farmers' Workbench. It grants a Horse buffs, including speed and health. [Recipe](https://github.com/user-attachments/assets/c50cbd4f-9ccc-4ab4-8769-faf8b8bb45f9)
+The Smoldering Saddle can be crafted in a Farmers' Workbench. It grants a Horse buffs, including speed and health. [Recipe](https://github.com/user-attachments/assets/7fa12e4e-cef1-48a3-aaba-26f1f550bd1e)
